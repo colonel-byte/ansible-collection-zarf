@@ -41,7 +41,7 @@ ARG TARGETPLATFORM
 # version of each out of the AlmaLinux 10 repodata and rewrites these lines and the matching
 # build_args in .goreleaser.yaml together. Dependabot moves the two FROM digests above and
 # leaves these alone.
-ARG ANSIBLE_CORE_VERSION="2.16.16-2.el10_2.1"
+ARG ANSIBLE_CORE_VERSION="2.16.19-2.el10"
 ARG BASH_COMPLETION_VERSION="2.11-16.el10"
 
 # hadolint ignore=DL3040
