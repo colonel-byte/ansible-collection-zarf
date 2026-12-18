@@ -32,7 +32,7 @@
 #
 # It costs about 200MB in the image, which is zarf's own size: it vendors Helm, the Kubernetes
 # clients, Kustomize and cosign. There is no smaller artifact that is still the whole CLI.
-FROM ghcr.io/zarf-dev/zarf/agent:v1.1.1@sha256:2c680d2675f3a4677111d5d381578b78d878609f4ba8ef4942691e3152b56dd2 AS zarf
+FROM ghcr.io/zarf-dev/zarf/agent:v1.2.0@sha256:4c4063877feb02fc79d99b8d11654db8a4656a68bd5061334bb968fb3c4597df AS zarf
 
 FROM ghcr.io/almalinux/10-base:10.3@sha256:677055c28c1b3f2d31f7f83e0d7be802519b9632ce1362a2bf2f0070c176c8fd
 
