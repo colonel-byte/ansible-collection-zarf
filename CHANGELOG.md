@@ -1,5 +1,42 @@
 # Changelog
 
+## [0.89.1](https://github.com/colonel-byte/ansible-collection-zarf/compare/v0.89.0...v0.89.1) (2026-12-23)
+
+
+### Miscellaneous
+
+* **deps:** update Ansible to 2.16.19-2.el10 ([#203](https://github.com/colonel-byte/ansible-collection-zarf/issues/203)) ([91e1d20](https://github.com/colonel-byte/ansible-collection-zarf/commit/91e1d2073c3a939b2c8c0a43432f0fce0be24be9))
+
+
+### Build
+
+* **deps:** Bump github.com/fairwindsops/pluto/v5 from 5.24.4 to 5.24.5 ([#182](https://github.com/colonel-byte/ansible-collection-zarf/issues/182)) ([d193e69](https://github.com/colonel-byte/ansible-collection-zarf/commit/d193e69c623324d31ec3e1ec8a5e1851a1e15cbd))
+* **deps:** Bump github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp from 1.38.0 to 1.39.0 ([#191](https://github.com/colonel-byte/ansible-collection-zarf/issues/191)) ([957a32a](https://github.com/colonel-byte/ansible-collection-zarf/commit/957a32a8adabc8e7de187d4e48917d3bb2387641))
+* **deps:** Bump github.com/letsencrypt/boulder from 0.20261027.0 to 0.20261117.0 ([#185](https://github.com/colonel-byte/ansible-collection-zarf/issues/185)) ([eddadd4](https://github.com/colonel-byte/ansible-collection-zarf/commit/eddadd4712662b0c1e324e6965946fd4a6f33af6))
+* **deps:** Bump github.com/letsencrypt/boulder from 0.20261117.0 to 0.20261201.0 ([#198](https://github.com/colonel-byte/ansible-collection-zarf/issues/198)) ([0dd21f0](https://github.com/colonel-byte/ansible-collection-zarf/commit/0dd21f0d6a0f41927242d152aa11adc458931e21))
+* **deps:** Bump github.com/letsencrypt/boulder from 0.20261201.0 to 0.20261207.0 ([#205](https://github.com/colonel-byte/ansible-collection-zarf/issues/205)) ([817eb93](https://github.com/colonel-byte/ansible-collection-zarf/commit/817eb93d1466785c9642ee17da461bd80169127c))
+* **deps:** Bump github.com/letsencrypt/boulder from 0.20261207.0 to 0.20261214.0 ([#211](https://github.com/colonel-byte/ansible-collection-zarf/issues/211)) ([fbda87a](https://github.com/colonel-byte/ansible-collection-zarf/commit/fbda87a61b3b22edcea78b078a0a7fda8cc80dfb))
+* **deps:** Bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 in the core group ([#213](https://github.com/colonel-byte/ansible-collection-zarf/issues/213)) ([8d58d43](https://github.com/colonel-byte/ansible-collection-zarf/commit/8d58d43dd4fedfaf292136641805323a07d438fc))
+* **deps:** Bump https://github.com/astral-sh/ruff-pre-commit from v0.17.3 to 0.17.4 ([#175](https://github.com/colonel-byte/ansible-collection-zarf/issues/175)) ([2fb7840](https://github.com/colonel-byte/ansible-collection-zarf/commit/2fb784096bc4413addd3bbc346e3768a87cc8875))
+* **deps:** Bump https://github.com/astral-sh/ruff-pre-commit from v0.17.4 to 0.17.5 ([#179](https://github.com/colonel-byte/ansible-collection-zarf/issues/179)) ([134081d](https://github.com/colonel-byte/ansible-collection-zarf/commit/134081de3e7fdc2ee628666303f9bf2a18cf4e78))
+* **deps:** Bump https://github.com/astral-sh/ruff-pre-commit from v0.17.5 to 0.17.6 ([#188](https://github.com/colonel-byte/ansible-collection-zarf/issues/188)) ([06d482f](https://github.com/colonel-byte/ansible-collection-zarf/commit/06d482fefbf85f2f9cac1f9ff37780e9817c6dcd))
+* **deps:** Bump https://github.com/astral-sh/ruff-pre-commit from v0.17.6 to 0.17.7 ([#201](https://github.com/colonel-byte/ansible-collection-zarf/issues/201)) ([aaf2c51](https://github.com/colonel-byte/ansible-collection-zarf/commit/aaf2c519efc63f115f404ef811dbbabd0572e1a8))
+* **deps:** Bump https://github.com/astral-sh/ruff-pre-commit from v0.17.7 to 0.17.8 ([#209](https://github.com/colonel-byte/ansible-collection-zarf/issues/209)) ([7de80e6](https://github.com/colonel-byte/ansible-collection-zarf/commit/7de80e6b05c9e041063948ce2513f6480e82893e))
+* **deps:** Bump https://github.com/golangci/golangci-lint from v2.15.0 to 2.16.0 ([#200](https://github.com/colonel-byte/ansible-collection-zarf/issues/200)) ([a09c78c](https://github.com/colonel-byte/ansible-collection-zarf/commit/a09c78cf1c003a4788b428a8f6f1b699c3c89ab0))
+* **deps:** Bump https://github.com/google/keep-sorted from v0.10.0 to 0.11.0 ([#183](https://github.com/colonel-byte/ansible-collection-zarf/issues/183)) ([2731827](https://github.com/colonel-byte/ansible-collection-zarf/commit/273182761410f1f1c9c51e996aa31d5013804c25))
+* **deps:** Bump https://github.com/google/keep-sorted from v0.11.0 to 0.11.1 ([#199](https://github.com/colonel-byte/ansible-collection-zarf/issues/199)) ([3e0afb2](https://github.com/colonel-byte/ansible-collection-zarf/commit/3e0afb21ed350d3ec1be5f71306518614dff90bc))
+* **deps:** Bump https://github.com/python-jsonschema/check-jsonschema from 0.39.0 to 0.40.0 ([#195](https://github.com/colonel-byte/ansible-collection-zarf/issues/195)) ([6aff126](https://github.com/colonel-byte/ansible-collection-zarf/commit/6aff126894681df3ae191b18520306aa15444781))
+* **deps:** Bump the containers group across 1 directory with 2 updates ([#180](https://github.com/colonel-byte/ansible-collection-zarf/issues/180)) ([db2cd76](https://github.com/colonel-byte/ansible-collection-zarf/commit/db2cd7666267429220c75255b053cb8fb135c170))
+* **deps:** Bump the containers group across 1 directory with 2 updates ([#196](https://github.com/colonel-byte/ansible-collection-zarf/issues/196)) ([9a8841d](https://github.com/colonel-byte/ansible-collection-zarf/commit/9a8841dc449a32453f9b7766f61d237b1ce109a2))
+* **deps:** Bump the core group across 1 directory with 12 updates ([#202](https://github.com/colonel-byte/ansible-collection-zarf/issues/202)) ([b6098e8](https://github.com/colonel-byte/ansible-collection-zarf/commit/b6098e85cdea885101c3e1b09f6a256f668a5254))
+* **deps:** Bump the core group across 1 directory with 5 updates ([#210](https://github.com/colonel-byte/ansible-collection-zarf/issues/210)) ([cfd90de](https://github.com/colonel-byte/ansible-collection-zarf/commit/cfd90de72c36333ab7a71b29151a8a7befdf2471))
+* **deps:** Bump the core group with 2 updates ([#212](https://github.com/colonel-byte/ansible-collection-zarf/issues/212)) ([c15daaf](https://github.com/colonel-byte/ansible-collection-zarf/commit/c15daaf272168ae2f850db40867bd7e44c3e7be3))
+* **deps:** Bump the core group with 3 updates ([#173](https://github.com/colonel-byte/ansible-collection-zarf/issues/173)) ([08831f5](https://github.com/colonel-byte/ansible-collection-zarf/commit/08831f50b4feb643e8c9689d00f9e791cae528ef))
+* **deps:** Bump the core group with 5 updates ([#176](https://github.com/colonel-byte/ansible-collection-zarf/issues/176)) ([6fa20c1](https://github.com/colonel-byte/ansible-collection-zarf/commit/6fa20c1d442d81a0086dfe85e7245eb0b0c0e233))
+* **deps:** Bump zarf-dev/zarf/agent from v0.89.0 to v1.0.0 in /containers/ansible in the containers group ([#177](https://github.com/colonel-byte/ansible-collection-zarf/issues/177)) ([7062b65](https://github.com/colonel-byte/ansible-collection-zarf/commit/7062b651fb3a8e3a9a39d24fa2d156a42debc55e))
+* **deps:** Bump zarf-dev/zarf/agent from v1.1.0 to v1.1.1 in /containers/ansible in the containers group ([#204](https://github.com/colonel-byte/ansible-collection-zarf/issues/204)) ([92a4fba](https://github.com/colonel-byte/ansible-collection-zarf/commit/92a4fba9c226d80fc6af35c42256f2f66e232558))
+* **deps:** Bump zarf-dev/zarf/agent from v1.1.1 to v1.2.0 in /containers/ansible in the containers group ([#207](https://github.com/colonel-byte/ansible-collection-zarf/issues/207)) ([ec50715](https://github.com/colonel-byte/ansible-collection-zarf/commit/ec50715ba1f374ee388013ab4aa02b31ab65b673))
+
 ## [0.89.0](https://github.com/colonel-byte/ansible-collection-zarf/compare/v0.88.0...v0.89.0) (2026-11-01)
 
 
